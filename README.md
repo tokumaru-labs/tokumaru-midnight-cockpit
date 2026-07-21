@@ -1,54 +1,73 @@
+English | [日本語](README.ja.md)
+
 # Tokumaru Midnight Cockpit
 
 **Publisher:** Tokumaru Labs
 **Version:** 0.1.0 (Classic — no background image)
 **License:** GPL-3.0-only for the source files (`manifest.json`, `README.md`). See [LICENSE](./LICENSE) and [TRADEMARKS.md](./TRADEMARKS.md) for brand-name terms.
 
-## コンセプト
+## Concept
 
-Tokumaru Labs の秘密基地・コックピットをイメージした Chrome テーマです。
-深いネイビーとチャコールを基調に、選択中のタブだけ落ち着いたシアン〜ブルーのアクセントを効かせています。派手なゲーミングRGB調にはせず、長時間の使用でも目が疲れにくい、落ち着いたトーンを目指しました。非選択タブは暗めに沈めつつ、文字は視認性を保っています。
+Tokumaru Midnight Cockpit is a Chrome theme inspired by Tokumaru Labs' secret-base cockpit aesthetic. It's built around deep navy and charcoal tones, with a calm cyan-to-blue accent reserved for the active tab. Rather than a flashy gaming-RGB look, it aims for a subdued tone that's easy on the eyes during long sessions. Inactive tabs are dimmed while text remains legible.
 
-このバージョン(v0.1.0 / Classic)は背景画像を使わず、配色(`theme.colors` / `theme.tints` / `theme.properties`)のみで構成しています。JavaScript・HTML・権限は一切含まれていません。
+This release (v0.1.0 / Classic) uses no background image — it's built entirely from color values (`theme.colors` / `theme.tints` / `theme.properties`). It contains no JavaScript, no HTML, and requests no permissions.
 
-## 主要配色
+## Safety & Privacy
 
-| 用途 | キー | HEX | RGB |
+- **No JavaScript** — the theme contains no scripts.
+- **No HTML** — no HTML files are included.
+- **No permissions** — the extension manifest requests zero permissions.
+- **No network communication** — the theme makes no external requests.
+- **No tracking** — nothing is collected, measured, or transmitted.
+
+This is a pure Chrome theme: a `manifest.json` describing colors only.
+
+## Key Colors
+
+| Purpose | Key | HEX | RGB |
 |---|---|---|---|
-| ウィンドウフレーム(非選択タブ側の地色) | `frame` | #0F1720 | 15, 23, 32 |
-| 非アクティブウィンドウのフレーム | `frame_inactive` | #0B121A | 11, 18, 26 |
-| ツールバー / 選択中タブのアクセント | `toolbar` | #1B3A4B | 27, 58, 75 |
-| 選択中タブの文字色 | `tab_text` | #E8EDF2 | 232, 237, 242 |
-| 非選択タブの文字色 | `tab_background_text` | #9FB3C8 | 159, 179, 200 |
-| ブックマークバーの文字色 | `bookmark_text` | #C7D2DE | 199, 210, 222 |
-| 新しいタブページの背景 | `ntp_background` | #10181F | 16, 24, 31 |
-| 新しいタブページの文字色 | `ntp_text` | #DCE3EA | 220, 227, 234 |
-| 新しいタブページのリンク色 | `ntp_link` | #5FA8C9 | 95, 168, 201 |
-| 新しいタブページのヘッダー | `ntp_header` | #1B2A38 | 27, 42, 56 |
+| Window frame (inactive-tab area background) | `frame` | #0F1720 | 15, 23, 32 |
+| Frame of inactive windows | `frame_inactive` | #0B121A | 11, 18, 26 |
+| Toolbar / active tab accent | `toolbar` | #1B3A4B | 27, 58, 75 |
+| Active tab text color | `tab_text` | #E8EDF2 | 232, 237, 242 |
+| Inactive tab text color | `tab_background_text` | #9FB3C8 | 159, 179, 200 |
+| Bookmark bar text color | `bookmark_text` | #C7D2DE | 199, 210, 222 |
+| New Tab Page background | `ntp_background` | #10181F | 16, 24, 31 |
+| New Tab Page text color | `ntp_text` | #DCE3EA | 220, 227, 234 |
+| New Tab Page link color | `ntp_link` | #5FA8C9 | 95, 168, 201 |
+| New Tab Page header | `ntp_header` | #1B2A38 | 27, 42, 56 |
 
-### tints(補助的な色調整)
+### Tints (secondary color adjustments)
 
-- `buttons`: `[0.56, 0.18, 0.55]` — ツールバーのボタンアイコンに、アクセントと同系統のごく淡いブルーの色味を加える。彩度(2項目め)は 0.18 に抑え、ゲーミングRGB的な派手さを避けている。
-- `background_tab`: `[-1, -1, -1]` — Chrome標準の自動色調整を無効化し、`frame` で指定した色をそのまま非選択タブに適用する(意図した読みやすさ・暗さのバランスを保つため)。
+- `buttons`: `[0.56, 0.18, 0.55]` — applies a faint blue tint to toolbar button icons, consistent with the accent color. Saturation (the 2nd value) is kept low at 0.18 to avoid a gaming-RGB look.
+- `background_tab`: `[-1, -1, -1]` — disables Chrome's automatic color adjustment so inactive tabs use the `frame` color exactly as specified, preserving the intended readability and darkness balance.
 
-## Chromeでの手動インストール方法(Windows)
+## Manual Installation in Chrome (Windows)
 
-Chrome Web Store未公開のため、現時点では手動読み込みでのみ利用できます。
+This theme is not yet published on the Chrome Web Store, so it can currently only be loaded manually.
 
-1. Chrome を開き、アドレスバーに `chrome://extensions` と入力して Enter。
-2. 画面右上の「デベロッパーモード」トグルを ON にする。
-3. 左上の「パッケージ化されていない拡張機能を読み込む」をクリック。
-4. フォルダ選択ダイアログで本フォルダ(`tokumaru-midnight-cockpit`)を選択する。
-5. 拡張機能一覧に「Tokumaru Midnight Cockpit」が追加され、Chrome のウィンドウ全体の配色が変わることを確認する。
-6. 別のテーマに戻したい場合は、`chrome://extensions` で本テーマを「削除」するか、`chrome://settings/manageProfile` からテーマをリセットする。
+1. Open Chrome and go to `chrome://extensions`.
+2. Toggle "Developer mode" ON in the top-right corner.
+3. Click "Load unpacked" in the top-left corner.
+4. In the folder picker, select this folder (`tokumaru-midnight-cockpit`).
+5. Confirm that "Tokumaru Midnight Cockpit" appears in the extensions list and that Chrome's window colors have changed.
+6. To revert to your previous theme, either remove this theme from `chrome://extensions`, or reset the theme from `chrome://settings/manageProfile`.
 
-## バージョンについて
+## About the Version
 
-- **v0.1.0(本リリース)**: Classic版。背景画像なし、配色のみで構成。
-- 将来的に背景画像入りのバリエーションを追加する場合は、本フォルダ直下に `images/` を新設し、`manifest.json` の `theme.images` セクションで参照する想定です。
+- **v0.1.0 (this release)**: Classic edition. No background image — colors only.
+- A future variant with a background image may be added by placing assets under an `images/` folder and referencing them in the `theme.images` section of `manifest.json`.
 
-## ライセンスとブランド表記
+## License & Brand Notice
 
-- ソースファイル(`manifest.json`, `README.md`)は GPL-3.0-only の下で公開されています。詳細は [LICENSE](./LICENSE) を参照してください。
-- 背景画像等のアート素材は本リリース時点では存在しません。
-- 「Tokumaru Labs」および「Tokumaru Midnight Cockpit」というブランド名・テーマ名の扱いについては、ライセンス許諾とは別に [TRADEMARKS.md](./TRADEMARKS.md) を参照してください。
+- The source files (`manifest.json`, `README.md`) are released under GPL-3.0-only. See [LICENSE](./LICENSE) for details.
+- No art assets (e.g. background images) exist as of this release.
+- For the handling of the "Tokumaru Labs" and "Tokumaru Midnight Cockpit" brand and theme names — separate from the license grant — see [TRADEMARKS.md](./TRADEMARKS.md).
+
+## Issues & Feedback
+
+Found a bug or have a suggestion? Please open an issue on [GitHub Issues](https://github.com/tokumaru-labs/tokumaru-midnight-cockpit/issues).
+
+---
+
+Tokumaru Midnight Cockpit is developed and maintained by **Tokumaru Labs**.
