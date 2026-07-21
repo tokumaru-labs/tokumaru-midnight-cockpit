@@ -1,0 +1,8 @@
+.claude/
+*.zip
+*.crx
+*.pem
+*.log
+*.tmp
+*.bak
+*.pak
