@@ -1,8 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "Tokumaru Midnight Cockpit",
-  "version": "0.1.0",
-  "description": "A dark navy cockpit-inspired Chrome theme by Tokumaru Labs.",
+  "name": "__MSG_themeName__",
+  "version": "0.1.1",
+  "description": "__MSG_themeDescription__",
+  "default_locale": "en",
+  "icons": {
+    "128": "icons/icon128.png"
+  },
   "theme": {
     "colors": {
       "frame": [8, 19, 29],

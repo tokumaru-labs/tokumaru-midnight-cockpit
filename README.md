@@ -3,14 +3,18 @@ English | [日本語](README.ja.md)
 # Tokumaru Midnight Cockpit
 
 **Publisher:** Tokumaru Labs
-**Version:** 0.1.0 (Classic — no background image)
+**Version:** 0.1.1 (Classic)
 **License:** GPL-3.0-only for the source files (`manifest.json`, `README.md`). See [LICENSE](./LICENSE) and [TRADEMARKS.md](./TRADEMARKS.md) for brand-name terms.
+
+![Night runway artwork above Chrome's deep navy frame and blue active tab](store/en/01-night-approach.png)
+
+[Compare the default and themed tab bars](store/en/02-theme-comparison.png) · [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/tokumaru-midnight-cockpit/beojajgnobiaklkccnjlnpndbdcbebke)
 
 ## Concept
 
 Tokumaru Midnight Cockpit is a Chrome theme inspired by Tokumaru Labs' secret-base cockpit aesthetic. It's built around deep navy and charcoal tones, with a calm cyan-to-blue accent reserved for the active tab. Rather than a flashy gaming-RGB look, it aims for a subdued tone that's easy on the eyes during long sessions. Inactive tabs are dimmed while text remains legible.
 
-This release (v0.1.0 / Classic) uses no background image — it's built entirely from color values (`theme.colors` / `theme.tints` / `theme.properties`). It contains no JavaScript, no HTML, and requests no permissions.
+Classic sets the browser's colors through `theme.colors`, `theme.tints`, and `theme.properties`. The runway artwork appears in the icon and store listing. The theme contains no JavaScript or HTML and requests no permissions.
 
 ## Safety & Privacy
 
@@ -20,18 +24,16 @@ This release (v0.1.0 / Classic) uses no background image — it's built entirely
 - **No network communication** — the theme makes no external requests.
 - **No tracking** — nothing is collected, measured, or transmitted.
 
-This is a pure Chrome theme: a `manifest.json` describing colors only.
-
 ## Key Colors
 
 | Purpose | Key | HEX | RGB |
 |---|---|---|---|
-| Window frame (inactive-tab area background) | `frame` | #0F1720 | 15, 23, 32 |
-| Frame of inactive windows | `frame_inactive` | #0B121A | 11, 18, 26 |
-| Toolbar / active tab accent | `toolbar` | #1B3A4B | 27, 58, 75 |
-| Active tab text color | `tab_text` | #E8EDF2 | 232, 237, 242 |
-| Inactive tab text color | `tab_background_text` | #9FB3C8 | 159, 179, 200 |
-| Bookmark bar text color | `bookmark_text` | #C7D2DE | 199, 210, 222 |
+| Window frame (inactive-tab area background) | `frame` | #08131D | 8, 19, 29 |
+| Frame of inactive windows | `frame_inactive` | #060E16 | 6, 14, 22 |
+| Toolbar / active tab accent | `toolbar` | #1D465A | 29, 70, 90 |
+| Active tab text color | `tab_text` | #F4FCFF | 244, 252, 255 |
+| Inactive tab text color | `tab_background_text` | #7890A5 | 120, 144, 165 |
+| Bookmark bar text color | `bookmark_text` | #D8E5ED | 216, 229, 237 |
 | New Tab Page background | `ntp_background` | #10181F | 16, 24, 31 |
 | New Tab Page text color | `ntp_text` | #DCE3EA | 220, 227, 234 |
 | New Tab Page link color | `ntp_link` | #5FA8C9 | 95, 168, 201 |
@@ -44,7 +46,7 @@ This is a pure Chrome theme: a `manifest.json` describing colors only.
 
 ## Manual Installation in Chrome (Windows)
 
-This theme is not yet published on the Chrome Web Store, so it can currently only be loaded manually.
+To install from a local copy of this repository, follow these steps.
 
 1. Open Chrome and go to `chrome://extensions`.
 2. Toggle "Developer mode" ON in the top-right corner.
@@ -55,13 +57,14 @@ This theme is not yet published on the Chrome Web Store, so it can currently onl
 
 ## About the Version
 
-- **v0.1.0 (this release)**: Classic edition. No background image — colors only.
+- **v0.1.1** adds the night runway icon and English and Japanese store artwork.
+- **v0.1.0** introduced the Classic color theme.
 - A future variant with a background image may be added by placing assets under an `images/` folder and referencing them in the `theme.images` section of `manifest.json`.
 
 ## License & Brand Notice
 
 - The source files (`manifest.json`, `README.md`) are released under GPL-3.0-only. See [LICENSE](./LICENSE) for details.
-- No art assets (e.g. background images) exist as of this release.
+- The [original runway icon](store/night-approach.png) and the English and Japanese screenshots are in the `store/` directory.
 - For the handling of the "Tokumaru Labs" and "Tokumaru Midnight Cockpit" brand and theme names — separate from the license grant — see [TRADEMARKS.md](./TRADEMARKS.md).
 
 ## Issues & Feedback
