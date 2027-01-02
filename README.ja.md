@@ -3,12 +3,23 @@
 # Tokumaru Midnight Cockpit
 
 **Publisher:** Tokumaru Labs
-**Version:** 0.1.1（Classic）
+
 **License:** GPL-3.0-only for the source files (`manifest.json`, `README.md`)。詳細は [LICENSE](./LICENSE) および [TRADEMARKS.md](./TRADEMARKS.md) を参照してください。
 
 ![夜の滑走路と、テーマを適用したChromeの濃紺のフレームと青いタブ](store/ja/01-night-approach.png)
 
-[標準テーマとの配色比較](store/ja/02-theme-comparison.png) · [Chrome ウェブストアからインストール](https://chromewebstore.google.com/detail/tokumaru-midnight-cockpit/beojajgnobiaklkccnjlnpndbdcbebke)
+[標準テーマとの配色比較](store/ja/02-theme-comparison.png)
+
+## テーマを入手する
+
+| 配布先 | バージョン | 導入方法 |
+| --- | --- | --- |
+| [Chrome ウェブストア](https://chromewebstore.google.com/detail/tokumaru-midnight-cockpit/beojajgnobiaklkccnjlnpndbdcbebke) | v0.1.2 · 2027年1月1日更新 | パソコンでストアを開き、「Chrome に追加」を選びます。 |
+| [GitHub Releases](https://github.com/tokumaru-labs/tokumaru-midnight-cockpit/releases/tag/v0.1.1) | v0.1.1 | ZIPを展開し、下の手順に従ってChromeに読み込みます。 |
+
+明るい配色が好みなら、[Tokumaru Daylight Stillwater - Mist](https://chromewebstore.google.com/detail/tokumaru-daylight-stillwa/nhmedpgoaajadlkaeaicadpoigmadgno) もあります。少し藤色を重ねた青いタブと、淡い空色の新しいタブが特徴です。
+
+以下の配色表と手動インストール手順は、このリポジトリのファイルに対応しています。
 
 ## コンセプト
 
@@ -55,7 +66,7 @@ Classic は `theme.colors`、`theme.tints`、`theme.properties` でブラウザ�
 5. 拡張機能一覧に「Tokumaru Midnight Cockpit」が追加され、Chrome のウィンドウ全体の配色が変わることを確認する。
 6. 別のテーマに戻したい場合は、`chrome://extensions` で本テーマを「削除」するか、`chrome://settings/manageProfile` からテーマをリセットする。
 
-## バージョンについて
+## GitHub版の更新履歴
 
 - **v0.1.1** で夜の滑走路のアイコンと、日本語・英語のストア紹介画像を追加しました。
 - **v0.1.0** で Classic 版の配色を公開しました。
