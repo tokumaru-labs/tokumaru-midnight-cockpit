@@ -14,7 +14,7 @@ English | [日本語](README.ja.md)
 
 | Distribution | Version | How to install |
 | --- | --- | --- |
-| [Chrome Web Store](https://chromewebstore.google.com/detail/tokumaru-midnight-cockpit/beojajgnobiaklkccnjlnpndbdcbebke) | v0.1.2 · January 1, 2027 | Open the listing on a computer and select **Add to Chrome**. |
+| [Chrome Web Store](https://chromewebstore.google.com/detail/tokumaru-midnight-cockpit/beojajgnobiaklkccnjlnpndbdcbebke) | v0.1.2 · January 1, 2027 (Japan time) | Open the listing on a computer and select **Add to Chrome**. |
 | [GitHub release](https://github.com/tokumaru-labs/tokumaru-midnight-cockpit/releases/tag/v0.1.1) | v0.1.1 | Download and extract the ZIP, then follow the manual steps below. |
 
 Prefer a lighter tab strip? [Tokumaru Daylight Stillwater - Mist](https://chromewebstore.google.com/detail/tokumaru-daylight-stillwa/nhmedpgoaajadlkaeaicadpoigmadgno) pairs lavender-blue tabs with a pale sky-blue New Tab page.
